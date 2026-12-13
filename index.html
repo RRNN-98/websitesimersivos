@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ORDO — Websites imersivos</title>
 <meta name="description" content="Websites imersivos, com 3D e movimento, para empresas moçambicanas. Veja o site da sua empresa pronto antes de pagar.">
-<meta property="og:title" content="ORDO — Um site que faz o cliente parar, olhar e ligar">
+<meta property="og:title" content="ORDO — Tenha um site que transforma visitas em clientes">
 <meta property="og:description" content="Demo gratuita do website da sua empresa. Só paga se gostar.">
 <link rel="icon" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -93,11 +93,11 @@ p{margin:0}
 .hint i::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;border-radius:3px;background:#fff;transform:translateX(-50%);animation:wheel 1.8s infinite}
 @keyframes wheel{to{transform:translate(-50%,10px);opacity:0}}
 /* showcase revealed through the mask */
-.show{position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 45%,#1a1b1f,#070708 75%);clip-path:circle(0% at 50% 42%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:84px max(4vw,14px) 30px;will-change:clip-path}
+.show{position:absolute;inset:0;background:radial-gradient(70% 60% at 50% 45%,#1a1b1f,#070708 75%);clip-path:circle(0% at 50% 42%);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:96px max(4vw,14px) 24px;will-change:clip-path}
 .show .cap{text-align:center;margin-bottom:clamp(12px,2vw,26px)}
 .show .cap h2{font-size:clamp(24px,3vw,38px)}
 .show .cap p{color:var(--mute);margin-top:8px}
-.stage{position:relative;width:min(1000px,100%);aspect-ratio:16/8.4;perspective:1800px}
+.stage{position:relative;width:min(1000px,100%,calc((100svh - 300px) * 1.9));aspect-ratio:16/8.4;perspective:1800px;flex:none}
 .scene{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(var(--rx,10deg)) rotateY(var(--ry,-12deg)) scale(var(--sc,1));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .laptop{position:absolute;left:50%;top:2%;width:80%;transform:translateX(-52%)}
 .lid{background:#1b1c20;border-radius:16px 16px 6px 6px;padding:2.2% 2.2% 3%;box-shadow:inset 0 0 0 1px rgba(255,255,255,.14),0 60px 120px -30px rgba(0,0,0,.95)}
@@ -282,8 +282,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justif
       </div></div>
       <div class="copy" id="copy">
       <div class="slots fadeup" style="--d:.2s"><span class="dot"></span><span>Esta semana: <b class="slotsLeft">4</b> de <span class="slotsTotal">7</span> demos disponíveis</span></div>
-      <h1 aria-label="Um site que faz o cliente parar, olhar e ligar."><span class="w" style="--i:0">Um</span> <span class="w" style="--i:1">site</span> <span class="w" style="--i:2">que</span> <span class="w" style="--i:3">faz</span> <span class="w" style="--i:4">o</span> <span class="w" style="--i:5">cliente</span> <span class="w" style="--i:6">parar,</span> <span class="w" style="--i:7">olhar</span> <span class="w" style="--i:8">e</span> <span class="w hl" style="--i:9">ligar.</span></h1>
-      <p class="lead fadeup" style="--d:.9s">Websites imersivos, com 3D e movimento, para empresas moçambicanas. E vê o site da sua empresa pronto antes de pagar um metical.</p>
+      <h1 aria-label="Tenha um site que transforma visitas em clientes."><span class="w" style="--i:0">Tenha</span> <span class="w" style="--i:1">um</span> <span class="w" style="--i:2">site</span> <span class="w" style="--i:3">que</span> <span class="w" style="--i:4">transforma</span> <span class="w" style="--i:5">visitas</span> <span class="w" style="--i:6">em</span> <span class="w hl" style="--i:7">clientes.</span></h1>
+      <p class="lead fadeup" style="--d:.9s">Um site imersivo, com 3D e movimento, que faz a sua empresa parecer maior, ganhar a confiança do cliente à primeira vista e receber pedidos pelo WhatsApp. E vê-o pronto antes de pagar um metical.</p>
       <div class="ctas fadeup" style="--d:1.05s">
         <a class="btn btn-p" href="#demo">Quero ver o meu site</a>
         <a class="btn btn-g" href="#trabalhos">Ver sites que já fizemos</a>
